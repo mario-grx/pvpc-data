@@ -1,0 +1,406 @@
+{
+  "timestamp": "2026-12-12T19:45:01.965Z",
+  "date": "2026-12-13",
+  "indicator": {
+    "name": "Término de facturación de energía activa del PVPC 2.0TD",
+    "short_name": "PVPC T. 2.0TD",
+    "id": 1001
+  },
+  "geo": {
+    "id": 8741,
+    "name": "Península"
+  },
+  "hourlyPrices": [
+    {
+      "hour": 0,
+      "priceMWh": 228.15,
+      "priceKWh": 0.2282,
+      "price": 0.2282,
+      "datetime": "2026-12-13T00:00:00.000+01:00",
+      "datetime_utc": "2026-12-12T23:00:00Z"
+    },
+    {
+      "hour": 1,
+      "priceMWh": 216.41,
+      "priceKWh": 0.2164,
+      "price": 0.2164,
+      "datetime": "2026-12-13T01:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T00:00:00Z"
+    },
+    {
+      "hour": 2,
+      "priceMWh": 205.84,
+      "priceKWh": 0.2058,
+      "price": 0.2058,
+      "datetime": "2026-12-13T02:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T01:00:00Z"
+    },
+    {
+      "hour": 3,
+      "priceMWh": 196.54,
+      "priceKWh": 0.1965,
+      "price": 0.1965,
+      "datetime": "2026-12-13T03:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T02:00:00Z"
+    },
+    {
+      "hour": 4,
+      "priceMWh": 193.44,
+      "priceKWh": 0.1934,
+      "price": 0.1934,
+      "datetime": "2026-12-13T04:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T03:00:00Z"
+    },
+    {
+      "hour": 5,
+      "priceMWh": 202.41,
+      "priceKWh": 0.2024,
+      "price": 0.2024,
+      "datetime": "2026-12-13T05:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T04:00:00Z"
+    },
+    {
+      "hour": 6,
+      "priceMWh": 209.04,
+      "priceKWh": 0.209,
+      "price": 0.209,
+      "datetime": "2026-12-13T06:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T05:00:00Z"
+    },
+    {
+      "hour": 7,
+      "priceMWh": 221.83,
+      "priceKWh": 0.2218,
+      "price": 0.2218,
+      "datetime": "2026-12-13T07:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T06:00:00Z"
+    },
+    {
+      "hour": 8,
+      "priceMWh": 239.18,
+      "priceKWh": 0.2392,
+      "price": 0.2392,
+      "datetime": "2026-12-13T08:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T07:00:00Z"
+    },
+    {
+      "hour": 9,
+      "priceMWh": 197.63,
+      "priceKWh": 0.1976,
+      "price": 0.1976,
+      "datetime": "2026-12-13T09:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T08:00:00Z"
+    },
+    {
+      "hour": 10,
+      "priceMWh": 167.87,
+      "priceKWh": 0.1679,
+      "price": 0.1679,
+      "datetime": "2026-12-13T10:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T09:00:00Z"
+    },
+    {
+      "hour": 11,
+      "priceMWh": 155.08,
+      "priceKWh": 0.1551,
+      "price": 0.1551,
+      "datetime": "2026-12-13T11:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T10:00:00Z"
+    },
+    {
+      "hour": 12,
+      "priceMWh": 154.54,
+      "priceKWh": 0.1545,
+      "price": 0.1545,
+      "datetime": "2026-12-13T12:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T11:00:00Z"
+    },
+    {
+      "hour": 13,
+      "priceMWh": 144.39,
+      "priceKWh": 0.1444,
+      "price": 0.1444,
+      "datetime": "2026-12-13T13:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T12:00:00Z"
+    },
+    {
+      "hour": 14,
+      "priceMWh": 142.68,
+      "priceKWh": 0.1427,
+      "price": 0.1427,
+      "datetime": "2026-12-13T14:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T13:00:00Z"
+    },
+    {
+      "hour": 15,
+      "priceMWh": 158.27,
+      "priceKWh": 0.1583,
+      "price": 0.1583,
+      "datetime": "2026-12-13T15:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T14:00:00Z"
+    },
+    {
+      "hour": 16,
+      "priceMWh": 197.95,
+      "priceKWh": 0.1979,
+      "price": 0.1979,
+      "datetime": "2026-12-13T16:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T15:00:00Z"
+    },
+    {
+      "hour": 17,
+      "priceMWh": 243.6,
+      "priceKWh": 0.2436,
+      "price": 0.2436,
+      "datetime": "2026-12-13T17:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T16:00:00Z"
+    },
+    {
+      "hour": 18,
+      "priceMWh": 255.23,
+      "priceKWh": 0.2552,
+      "price": 0.2552,
+      "datetime": "2026-12-13T18:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T17:00:00Z"
+    },
+    {
+      "hour": 19,
+      "priceMWh": 260.28,
+      "priceKWh": 0.2603,
+      "price": 0.2603,
+      "datetime": "2026-12-13T19:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "hour": 20,
+      "priceMWh": 257.56,
+      "priceKWh": 0.2576,
+      "price": 0.2576,
+      "datetime": "2026-12-13T20:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T19:00:00Z"
+    },
+    {
+      "hour": 21,
+      "priceMWh": 248.17,
+      "priceKWh": 0.2482,
+      "price": 0.2482,
+      "datetime": "2026-12-13T21:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T20:00:00Z"
+    },
+    {
+      "hour": 22,
+      "priceMWh": 244.91,
+      "priceKWh": 0.2449,
+      "price": 0.2449,
+      "datetime": "2026-12-13T22:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T21:00:00Z"
+    },
+    {
+      "hour": 23,
+      "priceMWh": 227.35,
+      "priceKWh": 0.2274,
+      "price": 0.2274,
+      "datetime": "2026-12-13T23:00:00.000+01:00",
+      "datetime_utc": "2026-12-13T22:00:00Z"
+    }
+  ],
+  "summary": {
+    "totalHours": 24,
+    "minPrice": {
+      "valueMWh": 142.68,
+      "valueKWh": 0.1427,
+      "value": 0.1427,
+      "hour": 14,
+      "datetime": "2026-12-13T14:00:00.000+01:00"
+    },
+    "maxPrice": {
+      "valueMWh": 260.28,
+      "valueKWh": 0.2603,
+      "value": 0.2603,
+      "hour": 19,
+      "datetime": "2026-12-13T19:00:00.000+01:00"
+    },
+    "avgPriceMWh": 207.01,
+    "avgPriceKWh": 0.207,
+    "avgPrice": 0.207,
+    "cheapestIntervals": {
+      "1h": {
+        "startHour": 14,
+        "endHour": 14,
+        "averagePrice": 0.1427,
+        "prices": [
+          0.1427
+        ],
+        "percentageDiff": null,
+        "savingsVsMostExpensive": 45.18,
+        "savingsVsAverage": 31.07
+      },
+      "2h": {
+        "startHour": 13,
+        "endHour": 14,
+        "averagePrice": 0.1436,
+        "prices": [
+          0.1444,
+          0.1427
+        ],
+        "percentageDiff": 0.63,
+        "savingsVsMostExpensive": 44.56,
+        "savingsVsAverage": 30.63
+      },
+      "3h": {
+        "startHour": 12,
+        "endHour": 14,
+        "averagePrice": 0.1472,
+        "prices": [
+          0.1545,
+          0.1444,
+          0.1427
+        ],
+        "percentageDiff": 2.51,
+        "savingsVsMostExpensive": 42.88,
+        "savingsVsAverage": 28.89
+      },
+      "4h": {
+        "startHour": 11,
+        "endHour": 14,
+        "averagePrice": 0.1492,
+        "prices": [
+          0.1551,
+          0.1545,
+          0.1444,
+          0.1427
+        ],
+        "percentageDiff": 1.36,
+        "savingsVsMostExpensive": 41.56,
+        "savingsVsAverage": 27.93
+      },
+      "6h": {
+        "startHour": 10,
+        "endHour": 15,
+        "averagePrice": 0.1538,
+        "prices": [
+          0.1679,
+          0.1551,
+          0.1545,
+          0.1444,
+          0.1427,
+          0.1583
+        ],
+        "percentageDiff": 3.08,
+        "savingsVsMostExpensive": 38.87,
+        "savingsVsAverage": 25.7
+      },
+      "8h": {
+        "startHour": 9,
+        "endHour": 16,
+        "averagePrice": 0.1648,
+        "prices": [
+          0.1976,
+          0.1679,
+          0.1551,
+          0.1545,
+          0.1444,
+          0.1427,
+          0.1583,
+          0.1979
+        ],
+        "percentageDiff": 7.15,
+        "savingsVsMostExpensive": 31.87,
+        "savingsVsAverage": 20.39
+      }
+    },
+    "cheapestIntervalsDaytime": {
+      "1h": {
+        "startHour": 14,
+        "endHour": 14,
+        "averagePrice": 0.1427,
+        "prices": [
+          0.1427
+        ],
+        "percentageDiff": null,
+        "savingsVsMostExpensive": 45.18,
+        "savingsVsAverage": 31.07,
+        "percentageDiffVsFullDay": 0
+      },
+      "2h": {
+        "startHour": 13,
+        "endHour": 14,
+        "averagePrice": 0.1436,
+        "prices": [
+          0.1444,
+          0.1427
+        ],
+        "percentageDiff": 0.63,
+        "savingsVsMostExpensive": 44.56,
+        "savingsVsAverage": 30.63,
+        "percentageDiffVsFullDay": 0
+      },
+      "3h": {
+        "startHour": 12,
+        "endHour": 14,
+        "averagePrice": 0.1472,
+        "prices": [
+          0.1545,
+          0.1444,
+          0.1427
+        ],
+        "percentageDiff": 2.51,
+        "savingsVsMostExpensive": 42.88,
+        "savingsVsAverage": 28.89,
+        "percentageDiffVsFullDay": 0
+      },
+      "4h": {
+        "startHour": 11,
+        "endHour": 14,
+        "averagePrice": 0.1492,
+        "prices": [
+          0.1551,
+          0.1545,
+          0.1444,
+          0.1427
+        ],
+        "percentageDiff": 1.36,
+        "savingsVsMostExpensive": 41.56,
+        "savingsVsAverage": 27.93,
+        "percentageDiffVsFullDay": 0
+      },
+      "6h": {
+        "startHour": 10,
+        "endHour": 15,
+        "averagePrice": 0.1538,
+        "prices": [
+          0.1679,
+          0.1551,
+          0.1545,
+          0.1444,
+          0.1427,
+          0.1583
+        ],
+        "percentageDiff": 3.08,
+        "savingsVsMostExpensive": 38.87,
+        "savingsVsAverage": 25.7,
+        "percentageDiffVsFullDay": 0
+      },
+      "8h": {
+        "startHour": 9,
+        "endHour": 16,
+        "averagePrice": 0.1648,
+        "prices": [
+          0.1976,
+          0.1679,
+          0.1551,
+          0.1545,
+          0.1444,
+          0.1427,
+          0.1583,
+          0.1979
+        ],
+        "percentageDiff": 7.15,
+        "savingsVsMostExpensive": 29.36,
+        "savingsVsAverage": 20.39,
+        "percentageDiffVsFullDay": 0
+      }
+    },
+    "daytimeMatchesFullDay": true
+  }
+}
